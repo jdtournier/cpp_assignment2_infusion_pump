@@ -1,0 +1,10 @@
+paracetamol   120.0   50.0    0.95     General analgesic; high distribution.
+gentamicin    180.0   12.0    0.25     Potent antibiotic; low safety margin.
+vancomycin    360.0   40.0    0.70     Antibiotic; requires careful monitoring.
+theophylline  480.0   20.0    0.50     Bronchodilator; narrow therapeutic index.
+lidocaine     90.0    5.0     1.10     Local anesthetic; distributes heavily to fat.
+digoxin     2160.0    0.002   7.00     Cardiac med; very long half-life and high Vd.
+heparin       90.0    10.0    0.06     Anticoagulant; stays almost entirely in blood.
+phenytoin   1440.0    20.0    0.65     Anti-seizure; requires steady-state monitoring.
+amiodarone 40000.0    2.5    60.00     Anti-arrhythmic; extreme Vd and half-life.
+morphine     120.0    0.1     3.50     Opioid; fast acting with high tissue uptake.

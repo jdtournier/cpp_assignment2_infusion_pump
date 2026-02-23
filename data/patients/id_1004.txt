@@ -1,0 +1,8 @@
+ID: 1004
+name: Robert O'Connor
+notes: Septic Shock
+location: ICU - Bed 1
+weight: 105.7
+age: 68
+sex: M
+

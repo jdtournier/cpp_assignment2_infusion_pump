@@ -1,0 +1,8 @@
+ID: 1001
+name: Elena Rodriguez
+weight: 62.5
+sex: F
+age: 34
+location: ICU - Bed 4
+notes: Post-Op Recovery
+

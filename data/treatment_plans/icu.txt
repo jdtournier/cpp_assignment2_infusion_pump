@@ -1,0 +1,10 @@
+morphine 0 10.0
+gentamicin 0 100.0
+paracetamol 60 1000.0
+morphine 120 5.0
+gentamicin 240 100.0
+morphine 240 5.0
+paracetamol 360 1000.0
+morphine 360 5.0
+gentamicin 480 100.0
+morphine 480 10.0

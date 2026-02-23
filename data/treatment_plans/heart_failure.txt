@@ -1,0 +1,5 @@
+digoxin 0 0.7
+lidocaine 0 100.0
+lidocaine 60 100.0
+lidocaine 120 100.0
+lidocaine 1380 150.0

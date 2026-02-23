@@ -1,0 +1,7 @@
+ID: 1006
+name: Hiroshi Tanaka
+sex: M
+age: 79
+location: Geriatric Med
+notes: Chronic Bronchitis
+weight: 65.8

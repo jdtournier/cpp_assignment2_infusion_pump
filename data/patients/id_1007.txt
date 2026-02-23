@@ -1,0 +1,8 @@
+ID: 1007
+name: Chloe Beaumont
+location: Emergency
+sex: F
+age: 19
+weight: 48.2
+notes: Acute Anaphylaxis
+
